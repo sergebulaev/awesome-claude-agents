@@ -93,6 +93,7 @@ The Claude Code agent ecosystem has exploded with hundreds of specialized sub-ag
 - **Sales**: Lead generators, email automators, CRM specialists
 - **Analytics**: Business analysts, growth hackers, conversion optimizers
 - **Support**: Customer service, FAQ creators, documentation writers
+- **LinkedIn Skills**: [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — 10 Claude Code skills for LinkedIn marketing: viral hook formulas, comment drafting, algorithm audit, humanizer, profile optimizer, content planner, thread engagement. MIT licensed, installable via `/plugin marketplace add`.
 
 ## 🌐 Community & Platforms
 
